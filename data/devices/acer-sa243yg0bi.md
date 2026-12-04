@@ -1,14 +1,14 @@
 ---
 
 title: Acer SA243YG0bi
-category: Daily drivers
+category: Monitors
 icon: monitor
 
 ---
 
 # Brief
 
-Primary monitor.
+Former primary monitor.
 
 # Specs
 

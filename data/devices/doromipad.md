@@ -1,14 +1,14 @@
 ---
 
-title: doromipad
-category: Daily drivers
+title: doromipad 1
+category: Lost or sold
 icon: laptop
 
 ---
 
 # Brief
 
-ThinkPad L13 Yoga running NixOS. The portable machine.
+ThinkPad L13 Yoga running NixOS. Former portable machine, sold.
 
 # Specs
 

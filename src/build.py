@@ -810,10 +810,15 @@ def build_category(section_id):
             f"<span>{meta.get('title', slug)}</span>"
             f'<nz-icon name="direction"></nz-icon>'
             f"</a>"
-            for slug, meta, _ in items
+            for slug, meta, _ in sorted(
+                items, key=lambda item: item[1].get("title", item[0]).casefold()
+            )
         )
         + f"</div></div>"
-        for cat, items in cats.items()
+        for cat, items in sorted(
+            cats.items(),
+            key=lambda item: (item[0] != "Daily drivers", item[0].casefold()),
+        )
     )
     return now_html + f'<div class="cat-list">{groups}</div>'
 

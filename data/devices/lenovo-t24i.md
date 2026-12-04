@@ -1,14 +1,14 @@
 ---
 
 title: Lenovo T24i
-category: Daily drivers
+category: Monitors
 icon: monitor
 
 ---
 
 # Brief
 
-Secondary monitor.
+Former secondary monitor.
 
 # Specs
 

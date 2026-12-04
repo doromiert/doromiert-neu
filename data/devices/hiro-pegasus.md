@@ -1,13 +1,13 @@
 ---
 
 title: Hiro Pegasus
-category: Daily drivers
+category: Mice
 icon: mouse
 
 ---
 
 # Brief
 
-Daily mouse.
+Former daily mouse, replaced by the Logitech MX Master 4.
 
 # Story

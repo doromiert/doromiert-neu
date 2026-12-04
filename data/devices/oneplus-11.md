@@ -1,14 +1,14 @@
 ---
 
 title: OnePlus 11
-category: Daily drivers
+category: Phones
 icon: smartphone
 
 ---
 
 # Brief
 
-Main phone. Rooted with KernelSU, running CrDroid 12.10. 
+Former main phone. Rooted with KernelSU, running CrDroid 12.10.
 
 # Specs
 
