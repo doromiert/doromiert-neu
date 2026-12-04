@@ -16,24 +16,30 @@ RSS feed: https://doromiert.neg-zero.com/feed.xml
 
 ## Devices
 
-- [Acer SA243YG0bi](https://doromiert.neg-zero.com/devices/acer-sa243yg0bi.html) (Daily drivers)
+- [Acer SA243YG0bi](https://doromiert.neg-zero.com/devices/acer-sa243yg0bi.html) (Monitors)
+- [Dell Alienware AW2725Q QD-OLED](https://doromiert.neg-zero.com/devices/dell-alienware-aw2725q.html) (Daily drivers)
+- [Dell Plus S2725QS](https://doromiert.neg-zero.com/devices/dell-s2725qs.html) (Daily drivers)
 - [doromi tul I](https://doromiert.neg-zero.com/devices/doromi-tul-1.html) (Lost or sold)
 - [doromi tul 2](https://doromiert.neg-zero.com/devices/doromi-tul-2.html) (Daily drivers)
-- [doromipad](https://doromiert.neg-zero.com/devices/doromipad.html) (Daily drivers)
+- [doromipad 2](https://doromiert.neg-zero.com/devices/doromipad-2.html) (Daily drivers)
+- [doromipad 1](https://doromiert.neg-zero.com/devices/doromipad.html) (Lost or sold)
 - [Google Pixel 3a](https://doromiert.neg-zero.com/devices/google-pixel-3a.html) (Phones)
-- [Hiro Pegasus](https://doromiert.neg-zero.com/devices/hiro-pegasus.html) (Daily drivers)
+- [Hiro Pegasus](https://doromiert.neg-zero.com/devices/hiro-pegasus.html) (Mice)
 - [iPhone 6](https://doromiert.neg-zero.com/devices/iphone-6.html) (Phones)
 - [iPhone 7](https://doromiert.neg-zero.com/devices/iphone-7.html) (Phones)
 - [iPhone 8](https://doromiert.neg-zero.com/devices/iphone-8.html) (Phones)
 - [iPhone SE (1st gen)](https://doromiert.neg-zero.com/devices/iphone-se-1st-gen.html) (Phones)
 - [iPhone XR](https://doromiert.neg-zero.com/devices/iphone-xr.html) (Daily drivers)
-- [Lenovo T24i](https://doromiert.neg-zero.com/devices/lenovo-t24i.html) (Daily drivers)
+- [Lenovo T24i](https://doromiert.neg-zero.com/devices/lenovo-t24i.html) (Monitors)
+- [Logitech MX Master 4](https://doromiert.neg-zero.com/devices/logitech-mx-master-4.html) (Daily drivers)
 - [13" MacBook Pro (late 2013)](https://doromiert.neg-zero.com/devices/macbook-pro-2013.html) (Daily drivers)
 - [Mi 11T](https://doromiert.neg-zero.com/devices/mi-11t.html) (Phones)
 - [Negative Zero Server](https://doromiert.neg-zero.com/devices/negative-zero-server.html) (Daily drivers)
+- [Nintendo Switch 2](https://doromiert.neg-zero.com/devices/nintendo-switch-2.html) (Daily drivers)
 - [Nothing Ear (a)](https://doromiert.neg-zero.com/devices/nothing-ear-a.html) (Daily drivers)
 - [Nothing Phone (2)](https://doromiert.neg-zero.com/devices/nothing-phone-2.html) (Daily drivers)
-- [OnePlus 11](https://doromiert.neg-zero.com/devices/oneplus-11.html) (Daily drivers)
+- [OnePlus 11](https://doromiert.neg-zero.com/devices/oneplus-11.html) (Phones)
+- [OnePlus 15T](https://doromiert.neg-zero.com/devices/oneplus-15t.html) (Daily drivers)
 - [PlayStation Vita](https://doromiert.neg-zero.com/devices/ps-vita.html) (Daily drivers)
 - [Meta Quest 2](https://doromiert.neg-zero.com/devices/quest-2.html) (Lost or sold)
 - [Meta Quest 3](https://doromiert.neg-zero.com/devices/quest-3.html) (Daily drivers)
@@ -169,12 +175,12 @@ _The fastfetch looks good though._
 # Devices
 
 ## [Acer SA243YG0bi](https://doromiert.neg-zero.com/devices/acer-sa243yg0bi.html)
-_category: Daily drivers_
+_category: Monitors_
 _icon: monitor_
 
 # Brief
 
-Primary monitor.
+Former primary monitor.
 
 # Specs
 
@@ -185,6 +191,53 @@ Primary monitor.
 | Resolution | 1920×1080 |
 | Refresh rate | 120 Hz |
 | Ports | HDMI, VGA |
+
+# Story
+
+---
+
+## [Dell Alienware AW2725Q QD-OLED](https://doromiert.neg-zero.com/devices/dell-alienware-aw2725q.html)
+_category: Daily drivers_
+_icon: monitor_
+
+# Brief
+
+Daily monitor.
+
+# Specs
+
+| part | name |
+|---|---|
+| Size | 27" class |
+| Panel | QD-OLED |
+| Resolution | 3840×2160 |
+| Refresh rate | 240 Hz |
+
+[Specifications](https://www.dell.com/en-us/shop/monitors/apd/alienware-27-4k-qdoled-gaming-monitor-aw2725q/aw2725q_monitor/-)
+
+# Story
+
+---
+
+## [Dell Plus S2725QS](https://doromiert.neg-zero.com/devices/dell-s2725qs.html)
+_category: Daily drivers_
+_icon: monitor_
+
+# Brief
+
+Daily monitor.
+
+# Specs
+
+| part | name |
+|---|---|
+| Size | 27" |
+| Panel | IPS |
+| Resolution | 3840×2160 |
+| Refresh rate | 120 Hz |
+| Ports | 2× HDMI 2.1, DisplayPort 1.4 |
+
+[Specifications](https://www.dell.com/en-us/shop/monitors/apd/dell-27-plus-4k-monitor---s2725qs/s2725qs_monitor/-)
 
 # Story
 
@@ -298,13 +351,35 @@ It was also the first device I ever attempted to render a serious Blender animat
 
 ---
 
-## [doromipad](https://doromiert.neg-zero.com/devices/doromipad.html)
+## [doromipad 2](https://doromiert.neg-zero.com/devices/doromipad-2.html)
 _category: Daily drivers_
 _icon: laptop_
 
 # Brief
 
-ThinkPad L13 Yoga running NixOS. The portable machine.
+ThinkPad X13 Yoga. The portable machine.
+
+# Specs
+
+| part | name |
+|---|---|
+| Model | Lenovo ThinkPad X13 Yoga |
+| CPU | Intel Core i7 |
+| RAM | 16 GB |
+| Storage | 256 GB |
+| Form factor | 2-in-1 convertible |
+
+# Story
+
+---
+
+## [doromipad 1](https://doromiert.neg-zero.com/devices/doromipad.html)
+_category: Lost or sold_
+_icon: laptop_
+
+# Brief
+
+ThinkPad L13 Yoga running NixOS. Former portable machine, sold.
 
 # Specs
 
@@ -346,12 +421,12 @@ Two units gifted by my uncle.
 ---
 
 ## [Hiro Pegasus](https://doromiert.neg-zero.com/devices/hiro-pegasus.html)
-_category: Daily drivers_
+_category: Mice_
 _icon: mouse_
 
 # Brief
 
-Daily mouse.
+Former daily mouse, replaced by the Logitech MX Master 4.
 
 # Story
 
@@ -468,12 +543,12 @@ iOS fallback device. Not a true daily driver — just the first iPhone I'd grab 
 ---
 
 ## [Lenovo T24i](https://doromiert.neg-zero.com/devices/lenovo-t24i.html)
-_category: Daily drivers_
+_category: Monitors_
 _icon: monitor_
 
 # Brief
 
-Secondary monitor.
+Former secondary monitor.
 
 # Specs
 
@@ -483,6 +558,30 @@ Secondary monitor.
 | Panel | IPS |
 | Resolution | 1920×1080 |
 | Refresh rate | 60 Hz |
+
+# Story
+
+---
+
+## [Logitech MX Master 4](https://doromiert.neg-zero.com/devices/logitech-mx-master-4.html)
+_category: Daily drivers_
+_icon: mouse_
+
+# Brief
+
+Daily mouse, replacing the Hiro Pegasus.
+
+# Specs
+
+| part | name |
+|---|---|
+| Sensor | Darkfield high precision |
+| Resolution | 200–8000 DPI |
+| Connection | Wireless |
+| Report rate | 125 Hz |
+| Battery | 650 mAh, up to 70 days |
+
+[Specifications](https://support.logi.com/hc/en-in/articles/28321406604439-Specification-MX-Master-4)
 
 # Story
 
@@ -566,6 +665,30 @@ At the moment of writing this, it's not up due to work on ZenOS & other projects
 
 ---
 
+## [Nintendo Switch 2](https://doromiert.neg-zero.com/devices/nintendo-switch-2.html)
+_category: Daily drivers_
+_icon: gamepad_
+
+# Brief
+
+Daily console.
+
+# Specs
+
+| part | name |
+|---|---|
+| CPU/GPU | Custom NVIDIA processor |
+| Storage | 256 GB UFS, expandable with microSD Express |
+| Display | 7.9" LCD, 1920×1080, up to 120 Hz, HDR10 |
+| TV output | Up to 4K at 60 fps, or 1080p/1440p at 120 fps |
+| Controllers | Joy-Con 2 |
+
+[Specifications](https://www.nintendo.com/en-gb/Hardware/Nintendo-Switch-2/Nintendo-Switch-2-Specifications-2785627.html)
+
+# Story
+
+---
+
 ## [Nothing Ear (a)](https://doromiert.neg-zero.com/devices/nothing-ear-a.html)
 _category: Daily drivers_
 _icon: headphones_
@@ -612,12 +735,12 @@ Secondary Android device.
 ---
 
 ## [OnePlus 11](https://doromiert.neg-zero.com/devices/oneplus-11.html)
-_category: Daily drivers_
+_category: Phones_
 _icon: smartphone_
 
 # Brief
 
-Main phone. Rooted with KernelSU, running CrDroid 12.10. 
+Former main phone. Rooted with KernelSU, running CrDroid 12.10.
 
 # Specs
 
@@ -631,6 +754,30 @@ Main phone. Rooted with KernelSU, running CrDroid 12.10.
 | Battery | 5000 mAh, 100W wired |
 | OS | CrDroid 12.10 (Android 14) |
 | Root | KernelSU |
+
+# Story
+
+---
+
+## [OnePlus 15T](https://doromiert.neg-zero.com/devices/oneplus-15t.html)
+_category: Daily drivers_
+_icon: smartphone_
+
+# Brief
+
+Main phone. 16 GB / 1 TB model.
+
+# Specs
+
+| part | name |
+|---|---|
+| SoC | Snapdragon 8 Elite Gen 5 |
+| RAM | 16 GB |
+| Storage | 1 TB UFS 4.1 |
+| Display | 6.32", 165 Hz |
+| Battery | 7500 mAh |
+
+[Specifications](https://www.ithome.com/0/932/254.htm)
 
 # Story
 
