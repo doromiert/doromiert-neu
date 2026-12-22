@@ -49,6 +49,7 @@ RSS feed: https://doromiert.neg-zero.com/feed.xml
 - [Redmi Note 9](https://doromiert.neg-zero.com/devices/redmi-note-9.html) (Phones)
 - [Samsung Galaxy A50](https://doromiert.neg-zero.com/devices/samsung-a50.html) (Phones)
 - [Samsung Galaxy Note II](https://doromiert.neg-zero.com/devices/samsung-galaxy-note-ii.html) (Daily drivers)
+- [Samsung R86H Micro RGB](https://doromiert.neg-zero.com/devices/samsung-mre55r86h.html) (Daily drivers)
 - [Smartisan U2 Pro](https://doromiert.neg-zero.com/devices/smartisan-u2-pro.html) (Phones)
 - [Nintendo Wii U](https://doromiert.neg-zero.com/devices/wiiu.html) (Daily drivers)
 
@@ -990,6 +991,33 @@ I still like to use it for taking nostalgic photos.
 | Display | 5.5" Super AMOLED, 1280×720 |
 | Battery | 3100 mAh (removable) |
 | Release | 2012 |
+
+# Story
+
+---
+
+## [Samsung R86H Micro RGB](https://doromiert.neg-zero.com/devices/samsung-mre55r86h.html)
+_category: Daily drivers_
+_icon: monitor_
+
+# Brief
+
+Daily TV.
+
+# Specs
+
+| part | name |
+|---|---|
+| Model | MRE55R86HAUXXH (2026) |
+| Size | 55" |
+| Panel | LCD with Micro RGB backlight |
+| Resolution | 3840×2160 |
+| Refresh rate | 100 Hz native, up to 144 Hz VRR at 4K, 240 Hz DLG at 1080p |
+| HDR | HDR10+ |
+| OS | Tizen |
+| Ports | 4× HDMI (4K 144 Hz), 2× USB-A |
+
+[Specifications](https://www.samsung.com/pl/tvs/micro-rgb/r86h-55-inch-4k-smart-tv-mre55r86hauxxh/)
 
 # Story
 

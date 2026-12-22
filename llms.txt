@@ -49,6 +49,7 @@ RSS feed: https://doromiert.neg-zero.com/feed.xml
 - [Redmi Note 9](https://doromiert.neg-zero.com/devices/redmi-note-9.html) (Phones)
 - [Samsung Galaxy A50](https://doromiert.neg-zero.com/devices/samsung-a50.html) (Phones)
 - [Samsung Galaxy Note II](https://doromiert.neg-zero.com/devices/samsung-galaxy-note-ii.html) (Daily drivers)
+- [Samsung R86H Micro RGB](https://doromiert.neg-zero.com/devices/samsung-mre55r86h.html) (Daily drivers)
 - [Smartisan U2 Pro](https://doromiert.neg-zero.com/devices/smartisan-u2-pro.html) (Phones)
 - [Nintendo Wii U](https://doromiert.neg-zero.com/devices/wiiu.html) (Daily drivers)
 
