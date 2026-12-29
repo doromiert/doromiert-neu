@@ -40,6 +40,7 @@ RSS feed: https://doromiert.neg-zero.com/feed.xml
 - [Nothing Phone (2)](https://doromiert.neg-zero.com/devices/nothing-phone-2.html) (Daily drivers)
 - [OnePlus 11](https://doromiert.neg-zero.com/devices/oneplus-11.html) (Phones)
 - [OnePlus 15T](https://doromiert.neg-zero.com/devices/oneplus-15t.html) (Daily drivers)
+- [OnePlus 7 Pro](https://doromiert.neg-zero.com/devices/oneplus-7-pro.html) (Phones)
 - [PlayStation Vita](https://doromiert.neg-zero.com/devices/ps-vita.html) (Daily drivers)
 - [Meta Quest 2](https://doromiert.neg-zero.com/devices/quest-2.html) (Lost or sold)
 - [Meta Quest 3](https://doromiert.neg-zero.com/devices/quest-3.html) (Daily drivers)

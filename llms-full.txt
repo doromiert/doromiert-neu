@@ -40,6 +40,7 @@ RSS feed: https://doromiert.neg-zero.com/feed.xml
 - [Nothing Phone (2)](https://doromiert.neg-zero.com/devices/nothing-phone-2.html) (Daily drivers)
 - [OnePlus 11](https://doromiert.neg-zero.com/devices/oneplus-11.html) (Phones)
 - [OnePlus 15T](https://doromiert.neg-zero.com/devices/oneplus-15t.html) (Daily drivers)
+- [OnePlus 7 Pro](https://doromiert.neg-zero.com/devices/oneplus-7-pro.html) (Phones)
 - [PlayStation Vita](https://doromiert.neg-zero.com/devices/ps-vita.html) (Daily drivers)
 - [Meta Quest 2](https://doromiert.neg-zero.com/devices/quest-2.html) (Lost or sold)
 - [Meta Quest 3](https://doromiert.neg-zero.com/devices/quest-3.html) (Daily drivers)
@@ -779,6 +780,31 @@ Main phone. 16 GB / 1 TB model.
 | Battery | 7500 mAh |
 
 [Specifications](https://www.ithome.com/0/932/254.htm)
+
+# Story
+
+---
+
+## [OnePlus 7 Pro](https://doromiert.neg-zero.com/devices/oneplus-7-pro.html)
+_category: Phones_
+_icon: smartphone_
+
+# Brief
+
+Nebula Blue, 8 GB / 256 GB model.
+
+# Specs
+
+| part | name |
+|---|---|
+| SoC | Snapdragon 855 (SM8150) |
+| RAM | 8 GB LPDDR4X |
+| Storage | 256 GB UFS 3.0 |
+| Display | 6.67" Fluid AMOLED, 3120×1440, 90 Hz |
+| Battery | 4000 mAh, 30W Warp Charge |
+| Front camera | 16 MP motorized pop-up |
+
+[Specifications](https://www.oneplus.com/pl/7pro)
 
 # Story
 
